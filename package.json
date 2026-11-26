@@ -1,0 +1,13 @@
+{
+  "name": "eft-ccy0010-psa",
+  "version": "1.0.0",
+  "description": "EFT CCY0010 - Arquitectura web de 3 capas (ALB + ASG/EC2, RDS MySQL Multi-AZ, S3) - Pablo Soto Aranda (PSA)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mysql2": "^3.11.0"
+  }
+}
